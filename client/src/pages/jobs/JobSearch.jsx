@@ -214,6 +214,7 @@ function JobSearch() {
           </div>
         )}
       </div>
+      <p className="text-xs text-slate-400 text-center mt-10">Jobs powered by Adzuna</p>
     </div>
   )
 }
